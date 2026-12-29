@@ -1,31 +1,31 @@
 {
-  "packageVersion": "v2026.1222.111101",
-  "generatedAtIso": "2026-12-22T11:11:06.748Z",
+  "packageVersion": "v2026.1229.120820",
+  "generatedAtIso": "2026-12-29T12:08:26.640Z",
   "buildContext": "70f44bcbd33bd601561e6728f4887d1e33ccab4e",
   "status": "VALIDATED",
   "provenance": {
     "epa": {
       "source": "EPA FuelEconomy.gov",
       "sourceUrl": "https://www.fueleconomy.gov/ws/rest/vehicle/",
-      "retrievedAt": "2026-12-22T11:11:06.748Z",
+      "retrievedAt": "2026-12-29T12:08:26.640Z",
       "vehicleCount": 19
     },
     "eia": {
       "source": "U.S. Energy Information Administration (EIA)",
       "sourceUrl": "https://www.eia.gov/opendata/",
-      "retrievedAt": "2026-12-22T11:11:06.748Z",
+      "retrievedAt": "2026-12-29T12:08:26.640Z",
       "stateCount": 51
     },
     "stations": {
       "source": "NLR Alternative Fuel Stations API",
       "sourceUrl": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/",
-      "retrievedAt": "2026-12-22T11:11:06.748Z",
-      "totalStationsUs": 63405
+      "retrievedAt": "2026-12-29T12:08:26.640Z",
+      "totalStationsUs": 63384
     },
     "openei": {
       "source": "OpenEI Utility Rate Database (URDB v7)",
       "sourceUrl": "https://openei.org/services/doc/rest/util_rates/",
-      "retrievedAt": "2026-12-22T11:11:06.748Z",
+      "retrievedAt": "2026-12-29T12:08:26.640Z",
       "jurisdictionsCount": 10,
       "operatingUtilitiesCount": 12,
       "rateSchedulesCount": 12,
@@ -34,7 +34,7 @@
     "policy": {
       "source": "AFDC / NCSL Statutory Database",
       "sourceUrl": "https://afdc.energy.gov/laws/state",
-      "retrievedAt": "2026-12-22T11:11:06.748Z",
+      "retrievedAt": "2026-12-29T12:08:26.640Z",
       "policyStateCount": 51
     },
     "classificationSummary": {
@@ -1780,7 +1780,7 @@
     "stateSummary": {
       "CA": {
         "stateCode": "CA",
-        "totalStations": 22351,
+        "totalStations": 22322,
         "dcFastStations": 3026,
         "level2Stations": 18450,
         "topNetworks": [
@@ -1798,7 +1798,7 @@
       },
       "TX": {
         "stateCode": "TX",
-        "totalStations": 4248,
+        "totalStations": 4249,
         "dcFastStations": 742,
         "level2Stations": 3340,
         "topNetworks": [
@@ -1816,7 +1816,7 @@
       },
       "WA": {
         "stateCode": "WA",
-        "totalStations": 3583,
+        "totalStations": 3569,
         "dcFastStations": 450,
         "level2Stations": 2360,
         "topNetworks": [
@@ -1834,7 +1834,7 @@
       },
       "FL": {
         "stateCode": "FL",
-        "totalStations": 4934,
+        "totalStations": 4938,
         "dcFastStations": 820,
         "level2Stations": 3450,
         "topNetworks": [
@@ -1852,7 +1852,7 @@
       },
       "NY": {
         "stateCode": "NY",
-        "totalStations": 6189,
+        "totalStations": 6206,
         "dcFastStations": 710,
         "level2Stations": 4080,
         "topNetworks": [
